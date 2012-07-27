@@ -21,6 +21,12 @@ Get only a subset of these users:
 
 This will give you the genotypes for rs7903146 for the user-IDs 1 to 8.
 
+Get only a subset for certain users:
+
+    http://opensnp.org/snps/json/rs7903146/1,6,8.json
+
+This will give you the genotypes for the same SNP for user-IDs 1, 6 and 8.
+
 # Phenotypes
 
 Get all phenotypes entered
@@ -34,6 +40,10 @@ Get all phenotypes from a specific user(-ID)
 Get all phenotypes for a range of user-IDs
 
     http://opensnp.org/phenotypes/json/1-10.json
+
+Get all phenotypes for certain user(ID)s 1, 3 and 10
+
+    http://opensnp.org/phenotypes/json/1,3,10.json
 
 Get all known variations and all users sharing that phenotype for one phenotype(-ID)
 
