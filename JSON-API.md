@@ -21,7 +21,7 @@ Get only a subset of these users:
 
 This will give you the genotypes for rs7903146 for the user-IDs 1 to 8.
 
-Get only a subset for certain users:
+Get only a subset of certain user(-ID)s:
 
     http://opensnp.org/snps/json/rs7903146/1,6,8.json
 
