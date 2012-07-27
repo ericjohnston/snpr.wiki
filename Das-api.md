@@ -16,7 +16,7 @@ Each source lists all SNPs for a user with that ID, for example:
 
     http://opensnp.org/das/1/features
 
-lists all SNPs for the user with the ID 1 (Basti). To get only the SNPs for a certain chromosome between certain positions, use
+is the starting point to get all SNPs for the user with the ID 1 (Basti). To get only the SNPs for a certain chromosome between certain positions, use
 
     http://opensnp.org/das/(user-id)/features?segment=(chromosome-number):(start),(end)
 
