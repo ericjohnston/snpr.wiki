@@ -32,15 +32,15 @@ Live in ```app/jobs```, are called over ```rails console production``` or from i
 ```Resque.enqueue(Deletegenotype, genotype_id)```  
 Deletes all User_SNPs for the user who deleted the genotype with id ```genotype_id```
 
-```Resque.enqueue(FitbitDump, email, fitbit_profile_id)```
+```Resque.enqueue(FitbitDump, email, fitbit_profile_id)```  
 Writes a CSV for all Fitbit-entries for user with ```fitbit_profile_id``` and sends a link to ```email```.
 
-```Resque.enqueue(FitbitEdit, fitbit_profile_id)```
+```Resque.enqueue(FitbitEdit, fitbit_profile_id)```  
 Updates the Fitbit-data for user with ```fitbit_profile_id```
 
-```Resque.enqueue(FitbitEndSubscription, fitbit_profile_id)```
+```Resque.enqueue(FitbitEndSubscription, fitbit_profile_id)```  
 Destroys connection between openSNP and Fitbit for user with ```fitbit_profile_id``` and deletes the local profile
 
-```Resque.enqueue(FitbitInit, fitbit_profile_id)```
+```Resque.enqueue(FitbitInit, fitbit_profile_id)```  
 Creates connection between openSNP and Fitbit, creates local user-Fitbit-profile
 
