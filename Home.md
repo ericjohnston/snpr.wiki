@@ -3,3 +3,5 @@ Welcome to the openSNP-wiki, where we document the JSON and DAS-API. Caution: Wo
 [How to use the JSON-API](https://github.com/gedankenstuecke/snpr/wiki/JSON-API)
 
 [How to use the Distributed Annotation System](https://github.com/gedankenstuecke/snpr/wiki/DAS-API)
+
+[Rake-tasks]
