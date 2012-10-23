@@ -47,14 +47,12 @@ Destroys connection between openSNP and Fitbit for user with ```fitbit_profile_i
 Creates connection between openSNP and Fitbit, creates local user-Fitbit-profile
 
 ```Resque.enqueue(FitbitNotification, fitbit_profile_id)```  
-????
+Not sure right now.
 
-```Resque.enqueue(Fixphenotypes)```
-Old - used to delete empty phenotype-variations. Now handled by ActiveRecord.
-
-```Resque.enqueue(Frequency, snp_id)```
+```Resque.enqueue(Frequency, snp_id)```  
 Updates the allele-frequency of the SNP with ```snp_id```.
 
-```Resque.enqueue(GenomeGov)```
+```Resque.enqueue(GenomeGov)```  
+
 Fetches the newest SNP-annotation-CSV from genome.gov and updates all SNP-annotations accordingly.
 
