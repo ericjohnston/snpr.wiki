@@ -4,4 +4,4 @@ Welcome to the openSNP-wiki, where we document the JSON and DAS-API. Caution: Wo
 
 [How to use the Distributed Annotation System](https://github.com/gedankenstuecke/snpr/wiki/DAS-API)
 
-[Rake-tasks](https://github.com/gedankenstuecke/snpr/wiki/Rake-tasks-and-Resque-jobs)
+[Rake-tasks and Resque-jobs described](https://github.com/gedankenstuecke/snpr/wiki/Rake-tasks-and-Resque-jobs)
