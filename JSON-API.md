@@ -55,7 +55,7 @@ This returns a _snp_ object which gives basic details for a SNP and the annotati
 
 You can do the same thing for several SNPs:
 
-   http://opensnp.org/snps/json/annotation/rs7903146,rs9939609.json
+       http://opensnp.org/snps/json/annotation/rs7903146,rs9939609.json
 
 This will return two objects with the same attributes to above, but instead of the object being named _snp_ the object has the name of the SNP in question.
 
