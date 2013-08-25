@@ -53,6 +53,12 @@ This returns a _snp_ object which gives basic details for a SNP and the annotati
 * _position_: The position of the SNP, relative to the NCBI36 build of the human genome
 * _annotations_: A hash which has 3 keys: _mendeley_, _plos_ and _snpedia_. The value for each hash is an array of annotation-objects. 
 
+You can do the same thing for several SNPs:
+
+   http://opensnp.org/snps/json/annotation/rs7903146,rs9939609.json
+
+This will return two objects with the same attributes to above, but instead of the object being named _snp_ the object has the name of the SNP in question.
+
 ## Attributes for the _mendeley_ objects: 
 * _author_: First Author of the paper
 * _title_: The title of the paper
