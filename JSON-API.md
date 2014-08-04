@@ -51,6 +51,8 @@ This returns a _snp_ object which gives basic details for a SNP and the annotati
 * _name_: The name of the SNP
 * _chromosome_: The chromosome the SNP is located on
 * _position_: The position of the SNP, relative to the NCBI36 build of the human genome
+* _genotype_frequency_: A hash with genotype frequencies, as in: {"CC":869,"CT":631,"TT":142}
+* _allele_frequency_: A hash with allele frequencies, as in: {"A":0,"T":915,"G":0,"C":2369}
 * _annotations_: A hash which has 3 keys: _mendeley_, _plos_ and _snpedia_. The value for each hash is an array of annotation-objects. 
 
 You can do the same thing for several SNPs:
